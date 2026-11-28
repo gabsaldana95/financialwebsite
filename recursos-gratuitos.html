@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtm.js?id=G-6LSH1FKPJJ"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+    </script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recursos Gratuitos - GAB$ Coach Financiera</title>
+    <link rel="icon" type="image/png" href="assets/giby.png">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        brand: {
+                            'text-primary': '#000000',
+                            'bg-primary': '#FFFFFF',
+                            'text-secondary': '#129E9C',
+                            'bg-dark': '#05373A',
+                            'accent-primary': '#FA9C0F',
+                            'bg-tertiary': '#E6F7F9',
+                            'primary': '#00C2D9',
+                            'accent-secondary': '#FCEAC8',
+                            'accent-error': '#F08C82',
+                            'text-inactive': '#7E7E7E',
+                            'bg-secondary': '#EFEFEF',
+                            cyan: '#00C2D9',
+                            orange: '#FA9C0F',
+                            dark: '#05373A'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Nunito', 'sans-serif'],
+                        serif: ['Merriweather', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;700;800&display=swap" rel="stylesheet">
+    <style>
+        .gradient-bg {
+            background: linear-gradient(135deg, #1BBAD8 0%, #158b9f 100%);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased font-sans flex flex-col min-h-screen relative overflow-x-hidden">
+
+    <!-- Navbar -->
+    <header class="bg-white shadow-sm border-b-4 border-brand-orange sticky top-0 z-50">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex flex-col md:flex-row justify-between items-center gap-4">
+            <a href="index.html">
+                <img src="assets/logo.png" alt="GAB$ Coach Financiera Logo" class="h-16 object-contain cursor-pointer">
+            </a>
+            <nav class="flex flex-wrap justify-center items-center gap-2 md:gap-6">
+                <!-- Dropdown for Mis Asesorías -->
+                <div class="relative group">
+                    <button type="button" class="font-bold text-gray-500 hover:text-brand-dark transition-colors px-2 py-1 border-b-2 border-transparent flex items-center gap-1">
+                        Mis asesorías
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="absolute hidden group-hover:block top-full left-1/2 transform -translate-x-1/2 pt-2 z-50 w-56">
+                        <div class="bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden flex flex-col">
+                            <a href="index.html#sobremi" class="block w-full text-left px-4 py-3 text-sm text-gray-500 hover:bg-gray-50 hover:text-brand-cyan transition-colors border-l-4 border-transparent hover:border-brand-cyan font-bold">Ver todos los servicios</a>
+                            <a href="relajo-financiero.html" class="block w-full text-left px-4 py-3 text-sm text-gray-500 hover:bg-gray-50 hover:text-brand-cyan transition-colors border-l-4 border-transparent hover:border-brand-cyan">Ponle fin a tu relajo</a>
+                            <a href="checkeo-financiero.html" class="block w-full text-left px-4 py-3 text-sm text-gray-500 hover:bg-gray-50 hover:text-brand-cyan transition-colors border-l-4 border-transparent hover:border-brand-cyan">Check-up financiero</a>
+                            <a href="asesoria-retiro.html" class="block w-full text-left px-4 py-3 text-sm text-gray-500 hover:bg-gray-50 hover:text-brand-cyan transition-colors border-l-4 border-transparent hover:border-brand-cyan">Asesoría para el retiro</a>
+                            <a href="asesoria-inversion.html" class="block w-full text-left px-4 py-3 text-sm text-gray-500 hover:bg-gray-50 hover:text-brand-cyan transition-colors border-l-4 border-transparent hover:border-brand-cyan">Asesoría de inversión</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dropdown for Calculadoras -->
+                <div class="relative group">
+                    <button type="button" class="font-bold text-gray-500 hover:text-brand-dark transition-colors px-2 py-1 border-b-2 border-transparent flex items-center gap-1">
+                        Calculadoras
+                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+                    </button>
+                    <div class="absolute hidden group-hover:block top-full left-1/2 transform -translate-x-1/2 pt-2 z-50 w-64">
+                        <div class="bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden flex flex-col">
+                            <a href="index.html#retiro" class="block w-full text-left px-4 py-3 text-sm text-gray-500 hover:bg-gray-50 hover:text-brand-cyan transition-colors border-l-4 border-transparent hover:border-brand-cyan">Calculadora de aportaciones de retiro</a>
+                            <a href="index.html#coast" class="block w-full text-left px-4 py-3 text-sm text-gray-500 hover:bg-gray-50 hover:text-brand-cyan transition-colors border-l-4 border-transparent hover:border-brand-cyan">Calculadora COAST FIRE</a>
+                            <a href="index.html#impuestos" class="block w-full text-left px-4 py-3 text-sm text-gray-500 hover:bg-gray-50 hover:text-brand-cyan transition-colors border-l-4 border-transparent hover:border-brand-cyan">Calculadora de ISR y deducciones</a>
+                            <a href="index.html#perfil" class="block w-full text-left px-4 py-3 text-sm text-gray-500 hover:bg-gray-50 hover:text-brand-cyan transition-colors border-l-4 border-transparent hover:border-brand-cyan">Test de Perfil Inversionista</a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active Link: Recursos gratuitos -->
+                <a href="recursos-gratuitos.html" aria-current="page" class="font-bold text-brand-cyan border-b-2 border-brand-cyan transition-colors px-2 py-1">Recursos gratuitos</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        <!-- Hero Section -->
+        <section class="relative bg-[#E6F7F9] py-20 lg:py-28 overflow-hidden">
+            <!-- Decorative Elements -->
+            <img src="assets/blob-cyan.png" alt="" class="absolute top-0 right-0 w-96 opacity-20 transform translate-x-1/3 -translate-y-1/4 pointer-events-none">
+            <img src="assets/sparkle-cyan.png" alt="" class="absolute bottom-12 left-10 w-16 opacity-80 pointer-events-none animate-pulse">
+            <img src="assets/sparkle-orange.png" alt="" class="absolute top-14 right-[14%] w-12 opacity-80 pointer-events-none">
+            <img src="assets/giby-coin.png" alt="" class="absolute top-16 left-[12%] w-20 opacity-35 transform -rotate-12 pointer-events-none drop-shadow-sm hidden sm:block">
+            <img src="assets/giby-bill.png" alt="" class="absolute bottom-14 right-[12%] w-28 opacity-35 transform rotate-12 pointer-events-none drop-shadow-sm hidden sm:block">
+
+            <div class="max-w-5xl mx-auto px-4 relative z-10 text-center">
+                <span class="inline-block bg-white text-brand-text-secondary font-extrabold text-xs md:text-sm uppercase tracking-wider px-5 py-2 rounded-full shadow-sm border border-brand-cyan/20 mb-6">
+                    100% Gratuito • Plantillas, Guías y Contenido
+                </span>
+                <h1 class="text-4xl md:text-6xl font-extrabold text-brand-dark mb-6 leading-tight">
+                    Tus <span class="text-brand-cyan">Recursos Gratuitos</span> de Finanzas
+                </h1>
+                <p class="text-lg md:text-2xl text-gray-700 max-w-3xl mx-auto mb-10 leading-relaxed">
+                    Herramientas prácticas listas para usar en Google Drive: plantillas de presupuesto, guías para liquidar deudas e invertir mejor, además de mis artículos en LinkedIn y el podcast <em>Historias Financieras</em>.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="#biblioteca" class="w-full sm:w-auto inline-block bg-brand-orange text-white font-extrabold text-base md:text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl hover:bg-amber-500 hover:-translate-y-0.5 transform transition-all uppercase tracking-wide">
+                        Explorar plantillas y guías
+                    </a>
+                    <a href="https://drive.google.com/drive/folders/1m76VK9g28buRlygwwwjIO1tRC05EA0IX" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white border-2 border-brand-cyan text-brand-dark font-extrabold text-base md:text-lg px-8 py-4 rounded-full shadow-sm hover:bg-brand-cyan hover:text-white transition-all uppercase tracking-wide">
+                        <span>Abrir carpeta completa en Drive</span>
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"></path></svg>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Biblioteca de Recursos de Google Drive -->
+        <section id="biblioteca" class="py-16 md:py-20 bg-white">
+            <div class="max-w-6xl mx-auto px-4">
+                <div class="text-center max-w-3xl mx-auto mb-10">
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-brand-dark mb-4">
+                        Biblioteca de <span class="text-brand-cyan">Plantillas y Guías</span>
+                    </h2>
+                    <p class="text-base md:text-lg text-gray-600">
+                        Elige el recurso que necesitas hoy según tu meta financiera. Todos se abren directamente en tu Google Drive.
+                    </p>
+                </div>
+
+                <!-- Helpful Callout Banner -->
+                <div class="bg-[#FCEAC8]/50 border-l-4 border-brand-orange rounded-r-2xl p-5 md:p-6 mb-10 max-w-4xl mx-auto flex items-start gap-4 shadow-sm">
+                    <span class="text-2xl flex-shrink-0" aria-hidden="true">💡</span>
+                    <p class="text-sm md:text-base text-brand-dark leading-relaxed">
+                        ¿Usas una plantilla en Excel/Google Sheets? Ábrela y selecciona <strong>Archivo → Hacer una copia</strong> o <strong>Descargar</strong> para empezar a llenarla con tus propios datos.
+                    </p>
+                </div>
+
+                <!-- Category Filter Buttons -->
+                <div class="flex flex-wrap justify-center gap-2 md:gap-3 mb-10" role="group" aria-label="Filtrar recursos por categoría">
+                    <button type="button" data-filter="all" aria-pressed="true" onclick="filterResources('all')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-extrabold transition-all bg-brand-cyan text-white shadow-md">
+                        Todos (15)
+                    </button>
+                    <button type="button" data-filter="presupuesto" aria-pressed="false" onclick="filterResources('presupuesto')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-gray-100 text-gray-600 hover:bg-[#E6F7F9] hover:text-brand-dark">
+                        Presupuesto y Gastos
+                    </button>
+                    <button type="button" data-filter="patrimonio" aria-pressed="false" onclick="filterResources('patrimonio')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-gray-100 text-gray-600 hover:bg-[#E6F7F9] hover:text-brand-dark">
+                        Patrimonio y Diagnóstico
+                    </button>
+                    <button type="button" data-filter="deudas" aria-pressed="false" onclick="filterResources('deudas')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-gray-100 text-gray-600 hover:bg-[#E6F7F9] hover:text-brand-dark">
+                        Deudas y TDC
+                    </button>
+                    <button type="button" data-filter="inversion" aria-pressed="false" onclick="filterResources('inversion')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-gray-100 text-gray-600 hover:bg-[#E6F7F9] hover:text-brand-dark">
+                        Inversión y Ahorro
+                    </button>
+                    <button type="button" data-filter="consumo" aria-pressed="false" onclick="filterResources('consumo')" class="filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-gray-100 text-gray-600 hover:bg-[#E6F7F9] hover:text-brand-dark">
+                        Consumo y Familia
+                    </button>
+                </div>
+
+                <!-- Resource Cards Grid (All 15 Google Drive files) -->
+                <div id="resourcesGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+
+                    <!-- 1. Presupuesto Individual / Pareja -->
+                    <article data-category="presupuesto" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-cyan p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Presupuesto y Gastos</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                    📊 Excel / Sheets
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">1. Presupuesto Individual / Pareja</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Organiza tus ingresos, gastos fijos y metas de ahorro mensuales de forma clara, ya sea para ti o para planear en pareja.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1ZN8fZPDm8AxC7tMFm6b-XHGTQiG-eV67/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#E6F7F9] hover:bg-brand-cyan text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Abrir recurso</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 2. Tracker de Gastos Individual / Pareja -->
+                    <article data-category="presupuesto" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-cyan p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Presupuesto y Gastos</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                    📊 Excel / Sheets
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">2. Tracker de Gastos Individual / Pareja</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Lleva el registro diario de en qué se te va el dinero para detectar fugas y mantener el control de tu presupuesto.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1KX8BG9CLk4NUaatoiXrHD6NBR_MKVTGF/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#E6F7F9] hover:bg-brand-cyan text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Abrir recurso</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 3. Plantilla: Diseña tu presupuesto -->
+                    <article data-category="presupuesto" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-orange p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Presupuesto y Gastos</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                                    📄 Guía PDF
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">Plantilla: Diseña tu presupuesto</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Formato visual imprimible y editable para estructurar tus categorías de gasto antes de pasar a tu hoja de cálculo.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1tjYm9bObLDmq58Una1s6Zycpn2VRL0v6/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#FCEAC8]/60 hover:bg-brand-orange text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Ver y descargar</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 4. Calcula tu patrimonio -->
+                    <article data-category="patrimonio" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-cyan p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Patrimonio y Diagnóstico</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                    📊 Excel / Sheets · Crea tu copia
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">3. Calcula tu patrimonio</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Suma tus activos y resta tus pasivos para conocer tu patrimonio neto real y medir tu avance año con año.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1g9TkH19dY33_BEkKeAm_p8picvZF4LoX/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#E6F7F9] hover:bg-brand-cyan text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Abrir recurso</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 5. Estado financiero personal -->
+                    <article data-category="patrimonio" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-cyan p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Patrimonio y Diagnóstico</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                    📊 Excel / Sheets · Crea tu copia
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">4. Estado financiero personal</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Obtén una radiografía completa de tu flujo de efectivo, capacidad de ahorro y salud financiera en un solo lugar.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1SM-SXDRoZzyPrVqJmdZNMb4J78pmf88U/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#E6F7F9] hover:bg-brand-cyan text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Abrir recurso</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 6. Guía para Retrospectiva Financiera Anual -->
+                    <article data-category="patrimonio" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-orange p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Patrimonio y Diagnóstico</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                                    📄 Guía PDF
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">5. Guía para Retrospectiva Financiera Anual</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Preguntas clave y ejercicios de cierre anual para reflexionar sobre tus hábitos, celebrar logros y planear tu próximo año.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1TCB2gXYZmhR836qxY6ilwW_1U5j6evIT/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#FCEAC8]/60 hover:bg-brand-orange text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Ver y descargar</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 7. Guía y Checklist para liquidar tu deuda -->
+                    <article data-category="deudas" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-orange p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Deudas y TDC</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                                    📄 Guía PDF
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">6. Guía y Checklist para liquidar tu deuda</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Pasos concretos y checklist accionable para armar un plan realista que te ayude a salir de deudas sin ahogarte.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1eCDQWl59j4hAit5_nkvio8AQiVj4_Rup/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#FCEAC8]/60 hover:bg-brand-orange text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Ver y descargar</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 8. Plantilla: Lista de deudas -->
+                    <article data-category="deudas" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-cyan p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Deudas y TDC</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                    📊 Excel / Sheets · Crea tu copia
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">7. Plantilla: Lista de deudas</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Concentra saldos, tasas de interés y pagos mínimos en una sola tabla para priorizar cuál deuda liquidar primero.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1wPrgbVqAMPcOU0QZDZUoNunUGSO8Bzjt/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#E6F7F9] hover:bg-brand-cyan text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Abrir recurso</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 9. Guía: Usa tu tarjeta de crédito (TDC) correctamente -->
+                    <article data-category="deudas" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-orange p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Deudas y TDC</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                                    📄 Guía PDF
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">8. Guía: Usa tu tarjeta de crédito (TDC) correctamente</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Domina fecha de corte, fecha límite de pago y meses sin intereses para que tu tarjeta trabaje a tu favor sin pagar intereses.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1oCZPAF8__H4ivIYNlaQ-zoNVvLM24dJc/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#FCEAC8]/60 hover:bg-brand-orange text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Ver y descargar</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 10. Cuestionario: Define tu perfil inversionista -->
+                    <article data-category="inversion" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-orange p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Inversión y Ahorro</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                                    📄 Guía PDF
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">9. Cuestionario: Define tu perfil inversionista</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-3">
+                                Descubre tu tolerancia al riesgo y horizonte de inversión antes de elegir instrumentos financieros.
+                            </p>
+                            <p class="text-xs mb-5">
+                                <a href="index.html#perfil" class="font-bold text-brand-cyan hover:text-brand-dark underline transition-colors">
+                                    ¿Prefieres hacerlo aquí? Prueba el Test interactivo →
+                                </a>
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1inzyd6LwbgLC_I5EmOGGLzxGbB0XCCJl/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#FCEAC8]/60 hover:bg-brand-orange text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Ver y descargar</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 11. Plantilla: Portafolio inversionista -->
+                    <article data-category="inversion" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-cyan p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Inversión y Ahorro</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-700 border border-emerald-200">
+                                    📊 Excel / Sheets · Crea tu copia
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">10. Plantilla: Portafolio inversionista</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Registra tus inversiones por instrumento, porcentaje de asignación y rendimiento para mantener tu estrategia balanceada.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1XM0Jznnn19MhfFuWZzMSQ-Jjr6pccLXU/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#E6F7F9] hover:bg-brand-cyan text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Abrir recurso</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 12. Plantilla: Plan de ahorro -->
+                    <article data-category="inversion" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-orange p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Inversión y Ahorro</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                                    📄 Guía PDF
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">11. Plantilla: Plan de ahorro</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Baja tus metas a montos concretos y fechas límite para construir tu fondo de emergencia o próximo proyecto.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1YjLTKVHy7Ak2dNHelReeFBW6PPew3BLl/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#FCEAC8]/60 hover:bg-brand-orange text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Ver y descargar</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 13. Plantilla: Cómo dividir tu aguinaldo -->
+                    <article data-category="inversion" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-orange p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Inversión y Ahorro</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                                    📄 Guía PDF
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">12. Plantilla: Cómo dividir tu aguinaldo</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Aprovecha tus ingresos extra con propósito: equilibra deudas, inversión, ahorro y disfrute sin culpa.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1oB7AfGdbIVdCR6SlntOo1_OUNjJmg8OL/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#FCEAC8]/60 hover:bg-brand-orange text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Ver y descargar</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 14. Guía Consumidor Consciente (Termómetro editable) -->
+                    <article data-category="consumo" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-orange p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Consumo y Familia</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                                    📄 Guía PDF
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">13. Guía Consumidor Consciente (Termómetro editable)</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Evalúa tus compras antes de pasar la tarjeta con esta guía práctica basada en economía conductual.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1PqAhkGKHLPAcb9spE9R74lw0WAe3T9OL/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#FCEAC8]/60 hover:bg-brand-orange text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Ver y descargar</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                    <!-- 15. Actividad Niños: ¡Mi Aventura de Ahorro! -->
+                    <article data-category="consumo" class="resource-card bg-white rounded-3xl border border-gray-200 border-t-4 border-t-brand-orange p-6 shadow-sm hover:shadow-lg transition-all flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center justify-between gap-2 mb-4">
+                                <span class="text-xs font-extrabold uppercase tracking-wider text-brand-text-secondary">Consumo y Familia</span>
+                                <span class="inline-flex items-center px-3 py-1 rounded-full text-xs font-bold bg-amber-50 text-amber-700 border border-amber-200">
+                                    📄 Guía PDF
+                                </span>
+                            </div>
+                            <h3 class="text-xl font-extrabold text-brand-dark mb-2">14. Actividad Niños: ¡Mi Aventura de Ahorro!</h3>
+                            <p class="text-sm text-gray-600 leading-relaxed mb-6">
+                                Dinámica divertida y visual para enseñar a los más pequeños el valor del ahorro y cumplir metas paso a paso.
+                            </p>
+                        </div>
+                        <a href="https://drive.google.com/file/d/1Ln1jxLns14nBoFeUb1hw0veAcSpPQZfq/view?usp=sharing" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 w-full bg-[#FCEAC8]/60 hover:bg-brand-orange text-brand-dark hover:text-white font-extrabold text-sm px-5 py-3 rounded-xl transition-colors">
+                            <span>Ver y descargar</span>
+                            <span aria-hidden="true">→</span>
+                        </a>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- Podcast & Artículos en LinkedIn Section -->
+        <section class="py-16 md:py-20 bg-gray-50 border-t border-gray-100">
+            <div class="max-w-6xl mx-auto px-4">
+                <div class="text-center max-w-3xl mx-auto mb-12">
+                    <h2 class="text-3xl md:text-5xl font-extrabold text-brand-dark mb-4">
+                        Sigue aprendiendo: <span class="text-brand-cyan">Podcast y Artículos</span>
+                    </h2>
+                    <p class="text-base md:text-lg text-gray-600">
+                        Además de las plantillas y guías, también puedes escuchar mis episodios en Spotify y leer mis artículos sobre finanzas personales y economía conductual.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-stretch">
+                    <!-- Podcast Historias Financieras -->
+                    <div class="bg-[#E6F7F9] p-6 md:p-8 rounded-3xl border border-brand-cyan/20 shadow-sm flex flex-col sm:flex-row gap-6 items-center sm:items-start">
+                        <a href="https://open.spotify.com/show/2kZ3GOIibt7L4NzHjY12SF?si=6e0004a838d040e2" target="_blank" rel="noopener noreferrer" class="flex-shrink-0 group block">
+                            <img src="assets/podcast-cover.jpg" alt="Portada del Podcast Historias Financieras" class="w-32 h-32 sm:w-36 sm:h-36 rounded-2xl shadow-md object-cover transition-transform group-hover:scale-105 duration-200">
+                        </a>
+                        <div class="flex-1 text-center sm:text-left flex flex-col justify-between h-full">
+                            <div>
+                                <h3 class="font-extrabold text-brand-dark text-xl md:text-2xl mb-2 flex items-center justify-center sm:justify-start gap-2">
+                                    <span class="text-2xl" aria-hidden="true">🎙️</span> Podcast Historias Financieras
+                                </h3>
+                                <p class="text-sm md:text-base mb-5 text-gray-700 leading-relaxed">
+                                    Acompáñame en mi podcast en Spotify donde platicamos de finanzas, retiro, inversiones y la vida misma de una manera realista y relajada.
+                                </p>
+                            </div>
+                            <div>
+                                <a href="https://open.spotify.com/show/2kZ3GOIibt7L4NzHjY12SF?si=6e0004a838d040e2" target="_blank" rel="noopener noreferrer" class="inline-block bg-[#1DB954] text-white font-bold px-6 py-3 rounded-full hover:shadow-lg hover:-translate-y-0.5 transform transition-all text-sm uppercase tracking-wide">
+                                    Escuchar en Spotify
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Artículos en LinkedIn -->
+                    <div class="bg-white p-6 md:p-8 rounded-3xl border border-gray-200 shadow-sm flex flex-col justify-between">
+                        <div>
+                            <div class="flex items-center gap-3 mb-3">
+                                <span class="w-12 h-12 rounded-2xl bg-[#0A66C2]/10 text-[#0A66C2] flex items-center justify-center text-2xl flex-shrink-0" aria-hidden="true">📝</span>
+                                <h3 class="font-extrabold text-brand-dark text-xl md:text-2xl">Mis Artículos en LinkedIn</h3>
+                            </div>
+                            <p class="text-sm md:text-base mb-6 text-gray-700 leading-relaxed">
+                                Escribo periódicamente sobre economía conductual, psicología financiera, estrategias de retiro y cómo tomar mejores decisiones con tu dinero sin sufrir en el intento. ¡Te invito a leerlos y sumarte a la conversación!
+                            </p>
+                        </div>
+                        <div>
+                            <a href="https://www.linkedin.com/in/gabrielasaldana/" target="_blank" rel="noopener noreferrer" class="inline-block border-2 border-[#0A66C2] text-[#0A66C2] font-bold px-6 py-3 rounded-full hover:bg-[#0A66C2] hover:text-white transition-colors text-sm uppercase tracking-wide">
+                                Leer Artículos en LinkedIn
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Final -->
+        <section class="gradient-bg py-20 text-center relative overflow-hidden">
+            <img src="assets/blob-cyan.png" alt="" class="absolute top-0 right-0 w-80 opacity-10 transform translate-x-1/4 -translate-y-1/4 rotate-180 pointer-events-none">
+            <div class="max-w-3xl mx-auto px-4 relative z-10">
+                <h2 class="text-3xl md:text-5xl font-extrabold text-white mb-6">¿Quieres ir un paso más allá?</h2>
+                <p class="text-lg md:text-xl text-white opacity-95 mb-10 leading-relaxed">
+                    Si ya descargaste tus plantillas y quieres acompañamiento 1 a 1 para ordenar tus finanzas, planear tu retiro o armar tu portafolio, revisa mis asesorías o prueba nuestras calculadoras interactivas.
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a href="index.html#sobremi" class="w-full sm:w-auto inline-block bg-white text-brand-dark font-extrabold text-base md:text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl hover:-translate-y-1 transform transition-all uppercase tracking-wide">
+                        Ver Mis Asesorías
+                    </a>
+                    <a href="index.html#retiro" class="w-full sm:w-auto inline-block bg-brand-orange text-white font-extrabold text-base md:text-lg px-8 py-4 rounded-full shadow-lg hover:shadow-xl hover:bg-amber-500 hover:-translate-y-1 transform transition-all uppercase tracking-wide">
+                        Probar Calculadoras
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-brand-dark text-white pt-8 pb-32 mt-auto border-t-4 border-brand-cyan">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="text-brand-cyan font-bold text-xl mb-4">GAB$ Coach Financiera</p>
+
+            <div class="flex justify-center gap-6 mb-6">
+                <a href="https://www.instagram.com/gabscoachfinanciera/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-brand-orange transition-colors" title="Instagram">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/gabrielasaldana/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-brand-cyan transition-colors" title="LinkedIn">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M4.98 3.5c0 1.381-1.11 2.5-2.48 2.5s-2.48-1.119-2.48-2.5c0-1.38 1.11-2.5 2.48-2.5s2.48 1.12 2.48 2.5zm.02 4.5h-5v16h5v-16zm7.982 0h-4.968v16h4.969v-8.399c0-4.67 6.029-5.052 6.029 0v8.399h4.988v-10.131c0-7.88-8.922-7.593-11.018-3.714v-2.155z"/></svg>
+                </a>
+                <a href="https://www.facebook.com/p/Finanzas-con-Gabs-100091523372908/" target="_blank" rel="noopener noreferrer" class="text-gray-400 hover:text-blue-500 transition-colors" title="Facebook">
+                    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24"><path d="M9 8h-3v4h3v12h5v-12h3.642l.358-4h-4v-1.667c0-.955.192-1.333 1.115-1.333h2.885v-5h-3.808c-3.596 0-5.192 1.583-5.192 4.615v3.385z"/></svg>
+                </a>
+            </div>
+
+            <p class="text-gray-400 font-medium text-sm">© 2026 GAB$ Coach Financiera. Todos los derechos reservados.</p>
+            <p class="text-xs text-gray-500 mt-2 max-w-2xl mx-auto">Estos recursos son herramientas educativas y de apoyo personal. No constituyen asesoría financiera profesional personalizada.</p>
+        </div>
+    </footer>
+
+    <!-- Mascot (Giby) Contact Button -->
+    <div class="fixed bottom-0 right-4 lg:right-10 z-50 transition-transform duration-300 hover:scale-105 hover:-translate-y-2">
+        <a href="https://api.whatsapp.com/send?phone=5549226166" target="_blank" rel="noopener noreferrer" class="relative block group cursor-pointer">
+            <!-- Tooltip -->
+            <div class="absolute -top-14 md:-top-16 right-4 bg-white text-brand-dark px-4 py-2 rounded-2xl shadow-xl border-2 border-brand-cyan text-sm md:text-base font-extrabold w-max">
+                ¿Dudas? Habla con un asesor
+                <div class="absolute -bottom-[7px] right-8 w-3 h-3 bg-white border-b-2 border-r-2 border-brand-cyan transform rotate-45"></div>
+            </div>
+
+            <img src="assets/giby.png" alt="Habla con un asesor" class="w-24 md:w-32 lg:w-40 drop-shadow-2xl">
+        </a>
+    </div>
+
+    <script>
+        function filterResources(category) {
+            const cards = document.querySelectorAll('.resource-card');
+            const buttons = document.querySelectorAll('.filter-btn');
+
+            cards.forEach(card => {
+                const match = category === 'all' || card.dataset.category === category;
+                card.classList.toggle('hidden', !match);
+            });
+
+            buttons.forEach(btn => {
+                const isActive = btn.dataset.filter === category;
+                btn.setAttribute('aria-pressed', isActive ? 'true' : 'false');
+                if (isActive) {
+                    btn.className = 'filter-btn px-5 py-2.5 rounded-full text-sm font-extrabold transition-all bg-brand-cyan text-white shadow-md';
+                } else {
+                    btn.className = 'filter-btn px-5 py-2.5 rounded-full text-sm font-bold transition-all bg-gray-100 text-gray-600 hover:bg-[#E6F7F9] hover:text-brand-dark';
+                }
+            });
+        }
+    </script>
+</body>
+</html>
